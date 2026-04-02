@@ -125,7 +125,7 @@ Cette commande joue le rôle de script de préparation des données de démonstr
 
 ## 10. Dépôt GitHub public
 
-Le projet doit être publié sur un dépôt GitHub public.
+(https://github.com/Charaf9999/projet-school-management-idai)
 
 Le dépôt doit contenir au minimum :
 
@@ -136,20 +136,7 @@ Le dépôt doit contenir au minimum :
 
 ## 11. Lien de la vidéo de démonstration
 
-Ajouter ici le lien de la vidéo après l'avoir déposée sur Google Drive ou YouTube non répertorié.
 
 **Lien de la vidéo :** `À compléter avant la remise`
 
-## 12. Conseils de vérification avant remise
-
-Avant de rendre le projet, vérifier que :
-
-- le projet se lance sans erreur
-- les migrations passent correctement
-- les comptes de test fonctionnent
-- les rôles admin / enseignant / étudiant fonctionnent
-- les modules principaux s'affichent correctement
-- le dépôt GitHub est public
-- le README est bien présent
-- le lien de la vidéo a été ajouté
 
